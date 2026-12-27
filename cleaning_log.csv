@@ -1,0 +1,19 @@
+issue,affected,action
+Separate files and date format,5 files,"Combine, change time to datetime and price to number"
+Duplicate rows,1109098,Drop
+Missing dates,0,No action needed
+Almost empty column,category_code,Drop
+Missing brands,8265149,"Label as ""Unknown"""
+Zero and negative prices,86450,Drop
+Missing session IDs,4084,Drop
+Sessions with more than one user,272 sessions,Drop
+Users that act like bots,112 users,Drop
+"Automated sessions, 1-8 October 2019",48681 sessions,Drop
+Sessions longer than 24 hours,35840 sessions,"Keep, use the start date"
+Purchase without a cart in the same session,29354 sessions,"Keep in orders, leave out of cart abandonment"
+Cart without a product view,195782 sessions,Keep
+More removed than added in one session,124322 sessions,Count the value left behind as 0
+Days with very low activity,1,"Keep, add is_low_day"
+Unknown currency,1 column,Show money without a currency sign
+Time zone of the shoppers is not given,All rows,Use UTC dates
+Number types,12 columns,"Integers for counts, 2 decimals for money"
