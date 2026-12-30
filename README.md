@@ -1,5 +1,10 @@
 # Finding Where Shoppers Stop Before Paying
-An end-to-end product analytics project analyzing 20.7 million shopping events from a cosmetics e-commerce shop (October 2019 – February 2020)
+
+An end-to-end product analytics portfolio project analyzing 20.7 million shopping events from a cosmetics e-commerce shop to find where shoppers stop before paying (October 2019 – February 2020).
+
+**Tools Used:** Python (pandas, NumPy, statsmodels), SQL (DuckDB), Google Sheets
+
+**Methods / Metrics:** Data Cleaning, Bot Traffic Detection, Funnel Analysis, Cart Abandonment Rate, Conversion Rate (CVR), A/B Test Design, Product Requirements Document (PRD), Dashboarding
 
 Sheets link:
 
